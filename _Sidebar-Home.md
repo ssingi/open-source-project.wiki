@@ -1,5 +1,3 @@
-# 📌 open-source-project
-
 ---
 
 ## 📚 목차
