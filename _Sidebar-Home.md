@@ -1,9 +1,5 @@
 # 📌 open-source-project
 
-<details>
-<summary> chat_bot</summary>
-<div markdown="1">
-
 ---
 
 ## 📚 목차
