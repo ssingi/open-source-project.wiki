@@ -1,10 +1,36 @@
+# 📘 Open Source Project 위키
 
-# Home
-## open-source-project wiki
-* [1. 프로젝트 개요 및 소개](https://github.com/ssingi/open-source-project/wiki/open%E2%80%90source%E2%80%90project-%E2%80%90-1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94-%EB%B0%8F-%EC%86%8C%EA%B0%9C)
+이 위키는 오픈 소스 프로젝트의 전반적인 정보를 담고 있으며, 프로젝트의 개요, 설치 방법, 사용 방법, 개발 관련 정보를 순차적으로 제공합니다.
 
-* [2. 설치 및 설정 방법](https://github.com/ssingi/open-source-project/wiki/open%E2%80%90source%E2%80%90project-%E2%80%90-2.-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
+---
 
-* [3. 사용 방법](https://github.com/ssingi/open-source-project/wiki/open%E2%80%90source%E2%80%90project-%E2%80%90-3.-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
+## 📂 목차
 
-* [4. 개발 정보](https://github.com/ssingi/open-source-project/wiki/open%E2%80%90source%E2%80%90project-%E2%80%90-4.-%EA%B0%9C%EB%B0%9C-%EC%A0%95%EB%B3%B4)
+1. [프로젝트 개요 및 소개](open‐source‐project‐1.-프로젝트-개요-및-소개)
+2. [설치 및 설정 방법](open‐source‐project‐2.-설치-및-설정-방법)
+3. [사용 방법](open‐source‐project‐3.-사용-방법)
+4. [개발 정보](open‐source‐project‐4.-개발-정보)
+
+---
+
+## 📝 요약
+
+### 🔹 1. 프로젝트 개요 및 소개
+- 프로젝트의 목적과 주요 기능을 설명합니다.
+- 누구를 위한 프로젝트인지, 어떤 문제를 해결하는지 다룹니다.
+
+### 🔹 2. 설치 및 설정 방법
+- 로컬 개발 환경 구축을 위한 설치 과정 및 설정법 안내
+- 의존성 설치, 환경 변수 설정 등 포함
+
+### 🔹 3. 사용 방법
+- 실제 프로젝트 실행 및 주요 기능 사용법
+- 화면 설명, 사용 흐름 등
+
+### 🔹 4. 개발 정보
+- 기술 스택, 디렉토리 구조, 주요 컴포넌트 설명
+- 기여 방법 및 코드 스타일 가이드
+
+---
+
+🛠 프로젝트에 기여하고 싶다면 [기여 가이드](https://github.com/ssingi/open-source-project/blob/main/CONTRIBUTING.md)를 참고해주세요.
