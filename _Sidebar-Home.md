@@ -9,7 +9,8 @@
 4. [open‐source‐project ‐ 4. 개발 정보](https://github.com/ssingi/open-source-project/wiki/open%E2%80%90source%E2%80%90project-%E2%80%90-4.-%EA%B0%9C%EB%B0%9C-%EC%A0%95%EB%B3%B4)
 
 ---
-
+</div>
+</details>
 ## 1. 프로젝트 개요 및 소개
 이 프로젝트는 ...
 
@@ -27,3 +28,5 @@ npm install
 npm start
 ```
 ## 4. 개발 정보 
+
+<details>
