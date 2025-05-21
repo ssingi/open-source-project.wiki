@@ -1,7 +1,5 @@
 # 📌 open-source-project
 
-## 오픈소스 프로젝트 10조
-
 <details>
 <summary> chat_bot</summary>
 <div markdown="1">
