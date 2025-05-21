@@ -9,24 +9,3 @@
 4. [open‐source‐project ‐ 4. 개발 정보](https://github.com/ssingi/open-source-project/wiki/open%E2%80%90source%E2%80%90project-%E2%80%90-4.-%EA%B0%9C%EB%B0%9C-%EC%A0%95%EB%B3%B4)
 
 ---
-</div>
-</details>
-## 1. 프로젝트 개요 및 소개
-이 프로젝트는 ...
-
-## 2. 설치 및 설정 방법
-- 프론트엔드: React, TypeScript
-- 백엔드: Node.js, Express
-- 데이터베이스: MongoDB
-- 기타: Docker, GitHub Actions
-
-## 3. 사용 방법
-```bash
-git clone https://github.com/your-repo/project.git
-cd project
-npm install
-npm start
-```
-## 4. 개발 정보 
-
-<details>
