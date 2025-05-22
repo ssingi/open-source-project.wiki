@@ -86,7 +86,7 @@ Gemini의 답변: 후쿠오카 여행 일정을 짜 드릴게요!
 - Apache License 2.0
 
 ## 📂 목차
-1. [사용 방법](open‐source‐project‐3.-사용-방법)
-2. [설치 및 설정 방법](open‐source‐project‐2.-설치-및-설정-방법)
-3. [개발 정보](open‐source‐project‐4.-개발-정보)
+1. [사용 방법](https://github.com/ssingi/open-source-project/wiki/%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
+2. [설치 및 설정 방법](https://github.com/ssingi/open-source-project/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
+3. [개발 정보](https://github.com/ssingi/open-source-project/wiki/%EA%B0%9C%EB%B0%9C-%EC%A0%95%EB%B3%B4)
 
