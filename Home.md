@@ -1,8 +1,3 @@
-## 📂 목차
-1. [사용 방법](open‐source‐project‐3.-사용-방법)
-2. [설치 및 설정 방법](open‐source‐project‐2.-설치-및-설정-방법)
-3. [개발 정보](open‐source‐project‐4.-개발-정보)
-
 ## 📌 open-source-project 소개
 
 ### 프로젝트 목표 및 목적 : 
@@ -21,3 +16,9 @@
 
 ### 라이선스 정보 : 
 - Apache License 2.0
+
+## 📂 목차
+1. [사용 방법](open‐source‐project‐3.-사용-방법)
+2. [설치 및 설정 방법](open‐source‐project‐2.-설치-및-설정-방법)
+3. [개발 정보](open‐source‐project‐4.-개발-정보)
+
