@@ -1,3 +1,9 @@
+<div align="center">
+
+![섬네일](https://github.com/user-attachments/assets/e60f3f13-a5d8-42ec-b666-3b3289ebcd44)
+
+</div>
+
 ## 📌 open-source-project 소개
 
 ### 프로젝트 목표 및 목적 : 
