@@ -1,4 +1,3 @@
----
 
 📌 본 문서는 [ssingi/open-source-project](https://github.com/ssingi/open-source-project) 저장소의 Wiki입니다.
 
