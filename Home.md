@@ -1,8 +1,7 @@
-<div align="center">
 
-![섬네일](https://github.com/user-attachments/assets/e60f3f13-a5d8-42ec-b666-3b3289ebcd44)
 
-</div>
+
+
 
 ## 📌 open-source-project 소개
 
@@ -15,7 +14,8 @@
 - 일본 내 원하는 도시 여행 계획 추천하는 AI챗봇 도쿄, 오사카, 교토에 대한 정형화된 여행 루트 제공 (Rasa 기반) 나머지 일본 도시에는 Gemini를 통한 자동 여행 계획 생성 카카오톡과 연동된 실시간 챗봇 서비스
 
 ### 데모 또는 스크린샷 : 
--
+
+ ![demo](https://github.com/user-attachments/assets/e60f3f13-a5d8-42ec-b666-3b3289ebcd44)
 
 ### 대상 사용자 : 
 - 일본 여행을 계획 중이거나 어디로갈지 정하지못한 사람들 빠르고 간편하게 여행 일정을 받고 싶은 사람들
