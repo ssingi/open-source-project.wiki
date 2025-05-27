@@ -24,12 +24,12 @@
 ### 대상 사용자 : 
 - 일본 여행이 처음이여서 무엇부터 준비를 해야할지 모르는 사람들
 - 일본 여행을 계획 중이거나 어디로갈지 정하지못한 사람들 빠르고 간편하게 여행 일정을 받고 싶은 사람들
-- 일본 여행 관련 정보를 Discord 기반으로 손쉽게 받아보고 싶은 사람들
+- 일본 여행 관련 정보를 `Discord` 기반으로 손쉽게 받아보고 싶은 사람들
 - 일본 도시 / 관광지에 대한 개인 맞춤형 여행 질문을 하고 싶은 사람들
 
 ### 라이선스 정보 : 
-- 소스코드 및 구성 요소 : MIT License
-- 사용된 외부 API 및 도구 : Rasa: Apache 2.0 License / Google Gemini API / Discord Bot API
+- 소스코드 및 구성 요소 : `MIT License`
+- 사용된 외부 API 및 도구 : `Rasa: Apache 2.0 License` / `Google Gemini API` / `Discord Bot API`
 
 ## 📂 목차
 1. [사용 방법](https://github.com/ssingi/open-source-project/wiki/%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
