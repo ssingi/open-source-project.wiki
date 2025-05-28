@@ -6,7 +6,9 @@
 
 - `gemini_api_key`는 `Google Cloud Console`에서 발급받아 `.env` 또는 환경변수로 관리
 
-### 1. Gemini API 사용
+
+
+## Gemini API 사용
 
 - `Google Cloud console`에서 `Gemini API Key` 발급 후 `Gemini API` 호출
 
@@ -64,7 +66,7 @@ class ActionGeminiFallback(Action):
 ```
 </details>
 
-###  2. Discord Developer Portal 사용
+## Discord Developer Portal 사용
 
 - Bot 탭에서 `Presence Intent` / `Server Members Intent` / `Message Content Intent` 설정 켜두기 및 Token 발급
 
