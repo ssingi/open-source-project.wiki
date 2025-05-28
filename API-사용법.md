@@ -86,12 +86,12 @@ class ActionGeminiFallback(Action):
 
 ## Discord 봇과의 연동
 
-- Discord 메시지를 수신하면 Rasa NLU에 전달하여 intent를 판별
+- `Discord` 메시지를 수신하면 `Rasa NLU`에 전달하여 `intent`를 판별
 
-- Rasa가 처리 불가능한 질문은 fallback으로 Gemini API에 넘기고, 응답 결과를 Discord 채널에 전송
+- `Rasa`가 처리 불가능한 질문은 `fallback`으로 `Gemini API`에 넘기고, 응답 결과를 `Discord` 채널에 전송
 
 ## 에러 처리 및 제한사항
 
-- Gemini API 호출 실패 시 재시도 로직 또는 사용자에게 에러 메시지를 안내
+- `Gemini API` 호출 실패 시 재시도 로직 또는 사용자에게 에러 메시지를 안내
 
 - API 사용량 제한(쿼터) 및 비용 관련은 처음 사용시 90일 혹은 특정 크레딧까지는 무료로 사용이 가능
