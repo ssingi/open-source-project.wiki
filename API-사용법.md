@@ -1,4 +1,4 @@
-### API 개요
+## API 개요
 
 - 이 챗봇은 `Rasa` 프레임워크를 기반으로 하며, 복잡하거나 지능적인 여행 추천을 위해 `Google Gemini API`를 활용
 
@@ -6,7 +6,9 @@
 
 - `gemini_api_key`는 `Google Cloud Console`에서 발급받아 `.env` 또는 환경변수로 관리
 
-### Gemini API 사용
+### 1. Gemini API 사용
+
+- `Google Cloud console`에서 `Gemini API Key` 발급 후 `Gemini API` 호출
 
 <details>
 
@@ -62,13 +64,31 @@ class ActionGeminiFallback(Action):
 ```
 </details>
 
-### Discord 봇과의 연동
+###  2. Discord Developer Portal 사용
+
+- Bot 탭에서 `Presence Intent` / `Server Members Intent` / `Message Content Intent` 설정 켜두기 및 Token 발급
+
+- OAuth2 탭에서 아래의 설정 대로 한 후 url 생성
+
+<details>
+<summary> OAuth2 설정 </summary>
+
+![image](https://github.com/user-attachments/assets/9b83b7b3-d5bc-4a45-b107-ac85230cd339)
+
+![image](https://github.com/user-attachments/assets/b488b6b0-bce2-46c7-a151-b57326052625)
+
+</details>
+
+-  사용할 Discord 서버에 초대 
+
+
+## Discord 봇과의 연동
 
 - Discord 메시지를 수신하면 Rasa NLU에 전달하여 intent를 판별
 
 - Rasa가 처리 불가능한 질문은 fallback으로 Gemini API에 넘기고, 응답 결과를 Discord 채널에 전송
 
-### 에러 처리 및 제한사항
+## 에러 처리 및 제한사항
 
 - Gemini API 호출 실패 시 재시도 로직 또는 사용자에게 에러 메시지를 안내
 
